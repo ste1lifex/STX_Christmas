@@ -1,0 +1,9 @@
+firmware/include/config.h
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+*.gcode
+*.3mf
+.env
+.venv/
